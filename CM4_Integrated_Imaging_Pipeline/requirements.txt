@@ -1,0 +1,3 @@
+# Use a venv created with --system-site-packages on Raspberry Pi OS.
+# NumPy, OpenCV, Picamera2, GPIO Zero, spidev and lgpio are OS-managed.
+ai-edge-litert==2.4.1

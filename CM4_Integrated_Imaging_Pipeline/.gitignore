@@ -1,0 +1,26 @@
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs
+data/frame_*/
+logs/
+
+# External datasets
+data/kaggle_correct_images/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Environment variables
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
