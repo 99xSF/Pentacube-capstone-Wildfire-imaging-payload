@@ -1,0 +1,36 @@
+{
+  "class_names": [
+    "clear",
+    "thin haze",
+    "thick smoke",
+    "cloud"
+  ],
+  "image_size": 96,
+  "patch_px": 56,
+  "tile_rows": 6,
+  "tile_cols": 8,
+  "test_accuracy": 0.8046,
+  "mobilenet_width": 0.5,
+  "tflite_math": "decimal numbers (weights stored as 8-bit)",
+  "visibility": {
+    "clear": "clear",
+    "thin haze": "partially obscured",
+    "thick smoke": "heavily obscured",
+    "cloud": "heavily obscured"
+  },
+  "smoke_alarm_class": "thick smoke",
+  "label_rules": {
+    "thick_blue": 0.18,
+    "haze_min_blue": 0.09,
+    "see_through": 0.5,
+    "fire_cloud_min_blue": 0.3,
+    "cloud_scene_min_share": 0.5,
+    "bright_ground": {
+      "max_blue": 0.15,
+      "min_see_through": 1.0,
+      "min_swir_detail": 0.6,
+      "min_swir": 0.22
+    }
+  },
+  "visibility_accuracy": 0.8327
+}
